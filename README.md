@@ -1,2 +1,2 @@
 # AI-Learning
-Python Learning.
+AI Learning.
